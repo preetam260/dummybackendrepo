@@ -1,0 +1,52 @@
+```gitignore
+# Build folders
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# Visual Studio
+.vs/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+
+# NuGet
+*.nupkg
+packages/
+
+# Test results
+TestResults/
+
+# Publish output
+publish/
+
+# Resharper
+_ReSharper*/
+*.DotSettings.user
+
+# EF Core local DB
+*.db
+*.db-shm
+*.db-wal
+
+# Docker
+docker-compose.override.yml
+```
